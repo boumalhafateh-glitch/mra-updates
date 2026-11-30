@@ -1,7 +1,7 @@
-version: 4.0.24
+version: 4.0.25
 files:
-  - url: https://media.githubusercontent.com/media/boumalhafateh-glitch/mra-updates/main/MRA-ERP-Setup-4.0.24.exe
-    sha512: vQtU+CO53mWnd5p5D47EkjSgyLFdVqbdZ8Htc/lU2KpYG3PCtm2h0HFqQhkt76t3Vu5XvNEls7kSGVAxwtU7mg==
-path: MRA-ERP-Setup-4.0.24.exe
-sha512: vQtU+CO53mWnd5p5D47EkjSgyLFdVqbdZ8Htc/lU2KpYG3PCtm2h0HFqQhkt76t3Vu5XvNEls7kSGVAxwtU7mg==
-releaseDate: '2026-11-29T21:20:00.829Z'
+  - url: https://media.githubusercontent.com/media/boumalhafateh-glitch/mra-updates/main/MRA-ERP-Setup-4.0.25.exe
+    sha512: FzWte8mEoCs0OmFupfagJvwCscpM4IdMAsbbIIIhLaisOqOL2sYjVCJK7PQoJpNVl8mkg45Uaw9R35NXoThsKQ==
+path: MRA-ERP-Setup-4.0.25.exe
+sha512: FzWte8mEoCs0OmFupfagJvwCscpM4IdMAsbbIIIhLaisOqOL2sYjVCJK7PQoJpNVl8mkg45Uaw9R35NXoThsKQ==
+releaseDate: '2026-11-30T13:49:41.503Z'
